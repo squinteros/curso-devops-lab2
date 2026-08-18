@@ -96,3 +96,9 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+# DockerHub
+https://hub.docker.com/repository/docker/squinterosderecho/curso-devops-lab2/general
+
+# GitHub
+https://github.com/squinteros/curso-devops-lab2.git
